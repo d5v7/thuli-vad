@@ -23,9 +23,10 @@ tags:
   - multilingual
 ---
 
-<img src="figures/thuli-logo.png" alt="Thuli VAD logo" width="120">
-
-# Thuli VAD — multilingual research pilot
+<div align="center">
+  <img src="figures/thuli-logo.png" alt="Thuli VAD logo" width="136">
+  <h1>Thuli VAD — multilingual research pilot</h1>
+</div>
 
 **Experimental voice activity detection for 16 kHz audio, trained with English and ten Indian languages.** Thuli produces one speech score for each 32 ms audio frame. The ONNX model is **29,271 bytes**.
 

@@ -1,0 +1,37 @@
+name: VAD testing report
+description: Report missed speech or false triggers in the Thuli pilot.
+title: "[Testing]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for testing. Do not post private or sensitive audio without permission."
+  - type: textarea
+    id: observation
+    attributes:
+      label: What happened and what did you expect?
+      description: Describe missed speech, false triggers, or another behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include language, speech or noise, and approximate frequency.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Device and environment
+      description: Operating system, browser, microphone, distance, and background sounds if known.
+  - type: input
+    id: settings
+    attributes:
+      label: Calibration and threshold
+      description: Whether background calibration was used and the threshold shown, if known.
+  - type: input
+    id: version
+    attributes:
+      label: Model or repository version
+      description: Commit, release, or model SHA if known.
