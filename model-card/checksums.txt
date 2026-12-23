@@ -1,0 +1,1 @@
+88cc80dd18a6f37a12058a36c78438445f4511f94ecf331096707fee74acd9ab  thuli-vad-multilingual.onnx

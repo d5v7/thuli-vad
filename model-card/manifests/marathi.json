@@ -1,0 +1,20 @@
+{
+  "source": "ai4bharat/IndicVoices",
+  "config": "marathi",
+  "revision": "c96f9088f138cf89d419da7e8e643e1f05c00a87",
+  "source_split": "train",
+  "language": "marathi",
+  "speaker_field": "speaker_id",
+  "recording_field": "speaker_id",
+  "audio_field": "audio_filepath",
+  "seed": 42,
+  "seconds": 3599.9680000000026,
+  "clips": 481,
+  "frames": {
+    "train": 95303,
+    "validation": 6754,
+    "test": 10442
+  },
+  "labels": "silero pseudo-labels, not human reviewed",
+  "teacher": "silero-vad 6.2.3"
+}

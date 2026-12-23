@@ -1,0 +1,12 @@
+digraph pipeline {
+  graph [bgcolor="#f6faf7", rankdir=LR, pad="0.3", nodesep="0.45", ranksep="0.55", fontname="sans-serif", label="THULI VAD  ·  INFERENCE PIPELINE", labelloc=t, fontsize=20, fontcolor="#173932"];
+  node [shape=box, style="rounded,filled", color="#d6e8e0", fillcolor="#f0f8f4", fontname="sans-serif", fontsize=13, margin="0.22,0.16", fontcolor="#173932"];
+  edge [color="#428a76", penwidth=2, arrowsize=0.7];
+  input [label="Audio input\n16 kHz · mono"];
+  frame [label="Frame audio\n512 samples = 32 ms"];
+  model [label="Thuli ONNX model\n29,271 bytes"];
+  score [label="Speech score\none per frame"];
+  decision [label="Optional decision layer\nthreshold · smoothing\nbackground calibration"];
+  output [label="Speech / no speech\nper-frame decision"];
+  input -> frame -> model -> score -> decision -> output;
+}

@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+.venv/
+data/
+training-output/
+*.npz
+*.pt
+*.onnx
+!model-card/thuli-vad-multilingual.onnx

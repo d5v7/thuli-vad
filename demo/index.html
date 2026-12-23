@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thuli VAD · Local test</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#172b29;background:#f3f6f3}body{margin:0}main{max-width:680px;margin:9vh auto;padding:0 24px}.tag{text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;color:#438077;font-weight:700}h1{font-size:clamp(2rem,6vw,3rem);letter-spacing:-.04em;margin:.55rem 0}p{line-height:1.55;color:#526762}.card{background:white;border:1px solid #dce6e0;border-radius:18px;padding:28px;margin:28px 0;box-shadow:0 8px 32px #1d40300a}.state{font-size:1.8rem;font-weight:700;margin:0 0 6px}.hint{margin:0 0 22px}.bar{background:#e7efeb;height:12px;border-radius:20px;overflow:hidden}.bar div{height:100%;width:0;background:#268a72;transition:width .1s}.row{display:flex;justify-content:space-between;margin-top:10px;font-size:.9rem;color:#526762}.actions{display:flex;gap:10px;flex-wrap:wrap}button{border:0;border-radius:10px;padding:12px 18px;font-weight:700;cursor:pointer;background:#1e7565;color:white}button.secondary{background:#e8f0ec;color:#234a40}button:disabled{opacity:.45;cursor:not-allowed}#message{min-height:1.5em;font-size:.9rem}footer{font-size:.85rem;color:#627872}
+</style>
+</head>
+<body><main><div class="tag">Thuli VAD · Local test</div><h1>Is someone speaking?</h1><p>Try your microphone with the multilingual pilot model. Speak, pause, and try different background sounds.</p>
+<div class="card"><div id="state" class="state" aria-live="polite">Ready to listen</div><p class="hint" id="hint">Start the microphone to see live predictions.</p><div class="bar" role="progressbar" aria-label="Speech probability" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="meter"><div id="fill"></div></div><div class="row"><span>Speech probability</span><strong id="score">—</strong></div></div>
+<div class="actions"><button id="start">Start microphone</button><button id="calibrate" class="secondary" disabled>Calibrate background</button><button id="stop" class="secondary" disabled>Stop</button></div><p id="message" role="status"></p><footer>Audio is processed on this computer. This pilot is not yet independently evaluated; a high score does not guarantee speech.</footer></main>
+<script type="module" src="/app.js"></script></body></html>

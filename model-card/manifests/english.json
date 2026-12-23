@@ -1,0 +1,20 @@
+{
+  "source": "openslr/librispeech_asr",
+  "config": "all",
+  "revision": "71cacbfb7e2354c4226d01e70d77d5fca3d04ba1",
+  "source_split": "train.clean.100",
+  "language": "english",
+  "speaker_field": "speaker_id",
+  "recording_field": "chapter_id",
+  "audio_field": "audio",
+  "seed": 42,
+  "seconds": 3599.9999999999995,
+  "clips": 283,
+  "frames": {
+    "train": 80414,
+    "validation": 32086,
+    "test": 0
+  },
+  "labels": "silero pseudo-labels, not human reviewed",
+  "teacher": "silero-vad 6.2.3"
+}

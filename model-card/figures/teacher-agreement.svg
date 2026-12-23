@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="690" viewBox="0 0 1000 690">
+<rect width="1000" height="690" rx="20" fill="#f6faf7"/>
+<g font-family="system-ui, sans-serif" fill="#15382e">
+<text x="55" y="58" font-size="25" font-weight="700">Agreement with the training teacher</text>
+<text x="55" y="88" font-size="15" fill="#8b4f24">Diagnostic F1 vs Silero-generated labels — not human-verified accuracy</text>
+<text x="55" y="112" font-size="14" fill="#536f65">Threshold 0.5 · sampled frames, not independent recordings · English not tested</text>
+<line x1="200" y1="141" x2="200" y2="585" stroke="#d8e5dd"/>
+<text x="200" y="613" text-anchor="middle" font-size="13" fill="#536f65">0.00</text>
+<line x1="362.5" y1="141" x2="362.5" y2="585" stroke="#d8e5dd"/>
+<text x="362.5" y="613" text-anchor="middle" font-size="13" fill="#536f65">0.25</text>
+<line x1="525.0" y1="141" x2="525.0" y2="585" stroke="#d8e5dd"/>
+<text x="525.0" y="613" text-anchor="middle" font-size="13" fill="#536f65">0.50</text>
+<line x1="687.5" y1="141" x2="687.5" y2="585" stroke="#d8e5dd"/>
+<text x="687.5" y="613" text-anchor="middle" font-size="13" fill="#536f65">0.75</text>
+<line x1="850" y1="141" x2="850" y2="585" stroke="#d8e5dd"/>
+<text x="850" y="613" text-anchor="middle" font-size="13" fill="#536f65">1.00</text>
+<text x="184" y="170" text-anchor="end" font-size="15">Hindi</text>
+<rect x="200" y="153" width="602.55" height="23" rx="4" fill="#2f8b72"/>
+<text x="866" y="170" font-size="14">0.927  (n=1024)</text>
+<text x="184" y="214" text-anchor="end" font-size="15">Bengali</text>
+<rect x="200" y="197" width="625.95" height="23" rx="4" fill="#2f8b72"/>
+<text x="866" y="214" font-size="14">0.963  (n=512)</text>
+<text x="184" y="258" text-anchor="end" font-size="15">Telugu</text>
+<rect x="200" y="241" width="612.30" height="23" rx="4" fill="#2f8b72"/>
+<text x="866" y="258" font-size="14">0.942  (n=768)</text>
+<text x="184" y="302" text-anchor="end" font-size="15">Marathi</text>
+<rect x="200" y="285" width="620.75" height="23" rx="4" fill="#2f8b72"/>
+<text x="866" y="302" font-size="14">0.955  (n=768)</text>
+<text x="184" y="346" text-anchor="end" font-size="15">Tamil</text>
+<rect x="200" y="329" width="621.40" height="23" rx="4" fill="#2f8b72"/>
+<text x="866" y="346" font-size="14">0.956  (n=512)</text>
+<text x="184" y="390" text-anchor="end" font-size="15">Urdu</text>
+<rect x="200" y="373" width="624.65" height="23" rx="4" fill="#2f8b72"/>
+<text x="866" y="390" font-size="14">0.961  (n=768)</text>
+<text x="184" y="434" text-anchor="end" font-size="15">Gujarati</text>
+<rect x="200" y="417" width="616.85" height="23" rx="4" fill="#2f8b72"/>
+<text x="866" y="434" font-size="14">0.949  (n=1024)</text>
+<text x="184" y="478" text-anchor="end" font-size="15">Kannada</text>
+<rect x="200" y="461" width="624.65" height="23" rx="4" fill="#2f8b72"/>
+<text x="866" y="478" font-size="14">0.961  (n=512)</text>
+<text x="184" y="522" text-anchor="end" font-size="15">Malayalam</text>
+<rect x="200" y="505" width="632.45" height="23" rx="4" fill="#2f8b72"/>
+<text x="866" y="522" font-size="14">0.973  (n=512)</text>
+<text x="184" y="566" text-anchor="end" font-size="15">Punjabi</text>
+<rect x="200" y="549" width="624.65" height="23" rx="4" fill="#2f8b72"/>
+<text x="866" y="566" font-size="14">0.961  (n=1280)</text>
+<text x="55" y="656" font-size="13" fill="#536f65">Scores are rounded from a manually reported diagnostic; no independent accuracy is claimed.</text>
+</g></svg>

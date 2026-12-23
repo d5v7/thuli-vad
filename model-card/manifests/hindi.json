@@ -1,0 +1,20 @@
+{
+  "source": "ai4bharat/IndicVoices",
+  "config": "hindi",
+  "revision": "c96f9088f138cf89d419da7e8e643e1f05c00a87",
+  "source_split": "train",
+  "language": "hindi",
+  "speaker_field": "speaker_id",
+  "recording_field": "speaker_id",
+  "audio_field": "audio_filepath",
+  "seed": 42,
+  "seconds": 3599.999999999999,
+  "clips": 425,
+  "frames": {
+    "train": 85578,
+    "validation": 13903,
+    "test": 13019
+  },
+  "labels": "silero pseudo-labels, not human reviewed",
+  "teacher": "silero-vad 6.2.3"
+}

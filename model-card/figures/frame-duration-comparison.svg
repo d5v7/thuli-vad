@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<rect width="1000" height="470" rx="18" fill="#f6faf7"/>
+<g font-family="system-ui, sans-serif" fill="#15382e">
+<text x="48" y="56" font-size="25" font-weight="700">Example frame and hop durations</text>
+<text x="48" y="85" font-size="15" fill="#8b4f24">Input cadence is not measured detection latency or accuracy</text>
+<line x1="240.00" y1="120" x2="240.00" y2="355" stroke="#d8e5dd"/>
+<text x="240.00" y="385" text-anchor="middle" font-size="13" fill="#536f65">0</text>
+<line x1="402.50" y1="120" x2="402.50" y2="355" stroke="#d8e5dd"/>
+<text x="402.50" y="385" text-anchor="middle" font-size="13" fill="#536f65">10</text>
+<line x1="565.00" y1="120" x2="565.00" y2="355" stroke="#d8e5dd"/>
+<text x="565.00" y="385" text-anchor="middle" font-size="13" fill="#536f65">20</text>
+<line x1="727.50" y1="120" x2="727.50" y2="355" stroke="#d8e5dd"/>
+<text x="727.50" y="385" text-anchor="middle" font-size="13" fill="#536f65">30</text>
+<line x1="890.00" y1="120" x2="890.00" y2="355" stroke="#d8e5dd"/>
+<text x="890.00" y="385" text-anchor="middle" font-size="13" fill="#536f65">40</text>
+<text x="222" y="150" text-anchor="end" font-size="15">Thuli pilot</text>
+<circle cx="760.00" cy="145" r="7" fill="#2f8b72"/>
+<text x="760.00" y="132" text-anchor="middle" font-size="13" fill="#315e51">32</text>
+<text x="222" y="205" text-anchor="end" font-size="15">Silero VAD (16 kHz)</text>
+<circle cx="760.00" cy="200" r="7" fill="#2f8b72"/>
+<text x="760.00" y="187" text-anchor="middle" font-size="13" fill="#315e51">32</text>
+<text x="222" y="260" text-anchor="end" font-size="15">TEN VAD hops</text>
+<circle cx="402.50" cy="255" r="7" fill="#2f8b72"/>
+<text x="402.50" y="242" text-anchor="middle" font-size="13" fill="#315e51">10</text>
+<circle cx="500.00" cy="255" r="7" fill="#2f8b72"/>
+<text x="500.00" y="242" text-anchor="middle" font-size="13" fill="#315e51">16</text>
+<text x="222" y="315" text-anchor="end" font-size="15">WebRTC VAD frames</text>
+<circle cx="402.50" cy="310" r="7" fill="#2f8b72"/>
+<text x="402.50" y="297" text-anchor="middle" font-size="13" fill="#315e51">10</text>
+<circle cx="565.00" cy="310" r="7" fill="#2f8b72"/>
+<text x="565.00" y="297" text-anchor="middle" font-size="13" fill="#315e51">20</text>
+<circle cx="727.50" cy="310" r="7" fill="#2f8b72"/>
+<text x="727.50" y="297" text-anchor="middle" font-size="13" fill="#315e51">30</text>
+<text x="565" y="427" text-anchor="middle" font-size="14" fill="#536f65">Milliseconds (ms)</text>
+<text x="48" y="453" font-size="12" fill="#536f65">Different buffering, state, smoothing and look-ahead mean these are not equivalent pipelines.</text>
+</g></svg>

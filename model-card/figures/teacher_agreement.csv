@@ -1,0 +1,11 @@
+language,f1_rounded,frames_sampled
+Hindi,0.927,1024
+Bengali,0.963,512
+Telugu,0.942,768
+Marathi,0.955,768
+Tamil,0.956,512
+Urdu,0.961,768
+Gujarati,0.949,1024
+Kannada,0.961,512
+Malayalam,0.973,512
+Punjabi,0.961,1280

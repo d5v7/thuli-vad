@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410">
+<rect width="1000" height="410" rx="18" fill="#f6faf7"/>
+<g font-family="system-ui, sans-serif" fill="#15382e">
+<text x="48" y="56" font-size="25" font-weight="700">ONNX model-file sizes</text>
+<text x="48" y="85" font-size="15" fill="#526d63">File size only · no claim about speed, quality or total deployment footprint</text>
+<line x1="220.00" y1="115" x2="220.00" y2="293" stroke="#d8e5dd"/>
+<text x="220.00" y="320" text-anchor="middle" font-size="13" fill="#536f65">0</text>
+<line x1="361.30" y1="115" x2="361.30" y2="293" stroke="#d8e5dd"/>
+<text x="361.30" y="320" text-anchor="middle" font-size="13" fill="#536f65">500</text>
+<line x1="502.61" y1="115" x2="502.61" y2="293" stroke="#d8e5dd"/>
+<text x="502.61" y="320" text-anchor="middle" font-size="13" fill="#536f65">1000</text>
+<line x1="643.91" y1="115" x2="643.91" y2="293" stroke="#d8e5dd"/>
+<text x="643.91" y="320" text-anchor="middle" font-size="13" fill="#536f65">1500</text>
+<line x1="785.22" y1="115" x2="785.22" y2="293" stroke="#d8e5dd"/>
+<text x="785.22" y="320" text-anchor="middle" font-size="13" fill="#536f65">2000</text>
+<text x="202" y="167" text-anchor="end" font-size="16">Thuli pilot</text>
+<rect x="220" y="145" width="8.27" height="32" rx="4" fill="#2f8b72"/>
+<text x="240.27" y="167" font-size="15" font-weight="700">29.271 kB</text>
+<text x="202" y="242" text-anchor="end" font-size="16">Silero VAD 6.2.3</text>
+<rect x="220" y="220" width="627.39" height="32" rx="4" fill="#7f9f94"/>
+<text x="859.39" y="242" font-size="15" font-weight="700">≈ 2,220 kB</text>
+<text x="545" y="348" text-anchor="middle" font-size="14" fill="#536f65">Model-file size in decimal kB (1 kB = 1,000 bytes)</text>
+<text x="48" y="380" font-size="13" fill="#536f65">Silero size is GitHub’s rounded display; runtime and preprocessing are excluded.</text>
+</g></svg>
